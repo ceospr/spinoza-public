@@ -1,10 +1,10 @@
 {
   "schema_version": "spinoza.public-dashboard.v1",
-  "updated_at_utc": "2026-12-14T20:00:40Z",
+  "updated_at_utc": "2026-12-14T20:15:38Z",
   "performance": {
-    "since_inception_return_pct": 19.79,
-    "ytd_return_pct": 19.79,
-    "daily_return_pct": -0.11,
+    "since_inception_return_pct": 20.57,
+    "ytd_return_pct": 20.57,
+    "daily_return_pct": 0.54,
     "max_drawdown_pct": 6.98,
     "current_drawdown_pct": 3.45,
     "win_rate_pct": 54.3
@@ -29,7 +29,7 @@
     },
     {
       "month": "2026-12",
-      "return_pct": -3.56
+      "return_pct": -2.93
     }
   ],
   "performance_history": [
@@ -403,7 +403,7 @@
     },
     {
       "date": "2026-12-14",
-      "return_pct": 19.79
+      "return_pct": 20.57
     }
   ]
 }

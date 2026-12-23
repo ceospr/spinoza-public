@@ -1,10 +1,10 @@
 {
   "schema_version": "spinoza.public-dashboard.v1",
-  "updated_at_utc": "2026-12-23T18:30:34Z",
+  "updated_at_utc": "2026-12-23T18:45:33Z",
   "performance": {
-    "since_inception_return_pct": 18.71,
-    "ytd_return_pct": 18.71,
-    "daily_return_pct": -1.38,
+    "since_inception_return_pct": 18.8,
+    "ytd_return_pct": 18.8,
+    "daily_return_pct": -1.3,
     "max_drawdown_pct": 6.98,
     "current_drawdown_pct": 3.09,
     "win_rate_pct": 52.9

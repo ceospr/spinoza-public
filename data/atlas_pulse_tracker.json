@@ -16,9 +16,25 @@
       "return_pct": 9.2274,
       "start_date": "2026-10-05",
       "status": "final"
+    },
+    {
+      "end_date": "2026-11-30",
+      "methodology": "10 original names, equal weight per name. 2026-11-02 close through 2026-11-30 close. Gross research reference returns, equal weighted across the original published names. Entry is the first completed session close after publication; exit is the last completed session of the stated period. Split-adjusted closes plus cash distributions; distributions reduce short returns. Excludes commissions, slippage, financing and borrow costs. These are fixed-cohort reference calculations, separate from live account performance.",
+      "month": "2026-11",
+      "return_pct": -2.9149,
+      "start_date": "2026-11-02",
+      "status": "final"
+    },
+    {
+      "end_date": "2026-12-23",
+      "methodology": "Rebuilt December 23, 2026 with the method used for November, from filings and prices public on November 30. Not published at the time. 10 names, equal weight per name. 2026-12-01 close through 2026-12-23 close. Gross research reference returns, equal weighted across the original published names. Entry is the first completed session close after publication; exit is the last completed session of the stated period. Split-adjusted closes plus cash distributions; distributions reduce short returns. Excludes commissions, slippage, financing and borrow costs. These are fixed-cohort reference calculations, separate from live account performance.",
+      "month": "2026-12",
+      "return_pct": -0.6229,
+      "start_date": "2026-12-01",
+      "status": "month_to_date"
     }
   ],
   "schema_version": "spinoza.public-research-performance.v1",
   "status": "published",
-  "updated_at_utc": "2026-10-30T21:26:53.824582Z"
+  "updated_at_utc": "2026-12-23T23:59:00Z"
 }

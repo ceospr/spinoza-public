@@ -1,6 +1,6 @@
 {
  "schema_version": "spinoza.public-theses.v1",
- "updated_at_utc": "2026-12-24T01:27:06Z",
+ "updated_at_utc": "2026-12-24T02:14:05Z",
  "theses": [
   {
    "symbol": "CF",
@@ -5390,13 +5390,13 @@
    "month": "2026-12",
    "price": 651.15,
    "price_date": "2026-11-30",
-   "value": 1247.25,
-   "value_low": 937.16,
-   "value_high": 1576.9,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 1298.34,
+   "value_low": 975.54,
+   "value_high": 1641.48,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 48% below fair value",
+    "Price is 50% below fair value",
     "Sales up 28.8% on a year ago, against +19.7% two quarters earlier",
     "Keeps 7.8% of sales as profit, against 7.0% a year ago"
    ],
@@ -5922,6 +5922,545 @@
    "stage": "Getting stronger"
   },
   {
+   "symbol": "EOG",
+   "name": "EOG Resources",
+   "sector": "Energy",
+   "side": "long",
+   "month": "2026-12",
+   "price": 151.52,
+   "price_date": "2026-11-30",
+   "value": 365.36,
+   "value_low": 265.39,
+   "value_high": 850.35,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
+   "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
+   "points": [
+    "Price is 59% below fair value",
+    "Sales up 46.2% on a year ago, against +22.1% two quarters earlier",
+    "Keeps 27.5% of sales as profit, against 24.5% a year ago"
+   ],
+   "metrics": {
+    "sales_growth": 0.4621,
+    "sales_growth_before": 0.2209,
+    "profit_margin": 0.2754,
+    "profit_margin_before": 0.2449,
+    "cash_margin": 0.4473,
+    "cash_margin_before": 0.4209,
+    "pe": 9.6,
+    "cash_yield": 0.1693
+   },
+   "quarter_end": "2026-09-30",
+   "quarters": [
+    [
+     "2023-12-31",
+     6357000000.0,
+     1988000000.0,
+     2891000000.0
+    ],
+    [
+     "2024-03-31",
+     6123000000.0,
+     1789000000.0,
+     2508000000.0
+    ],
+    [
+     "2024-06-30",
+     6025000000.0,
+     1690000000.0,
+     2531000000.0
+    ],
+    [
+     "2024-09-30",
+     5965000000.0,
+     1673000000.0,
+     3291000000.0
+    ],
+    [
+     "2024-12-31",
+     5585000000.0,
+     1251000000.0,
+     2595000000.0
+    ],
+    [
+     "2025-03-31",
+     5669000000.0,
+     1463000000.0,
+     2137000000.0
+    ],
+    [
+     "2025-06-30",
+     5478000000.0,
+     1345000000.0,
+     1885000000.0
+    ],
+    [
+     "2025-09-30",
+     5847000000.0,
+     1471000000.0,
+     2887000000.0
+    ],
+    [
+     "2025-12-31",
+     5638000000.0,
+     701000000.0,
+     2440000000.0
+    ],
+    [
+     "2026-03-31",
+     6921000000.0,
+     1980000000.0,
+     2755000000.0
+    ],
+    [
+     "2026-06-30",
+     8620000000.0,
+     2724000000.0,
+     4465000000.0
+    ],
+    [
+     "2026-09-30",
+     8549000000.0,
+     2781000000.0,
+     3637000000.0
+    ]
+   ],
+   "prices": [
+    [
+     "2024-10-31",
+     121.96
+    ],
+    [
+     "2024-11-07",
+     126.46
+    ],
+    [
+     "2024-11-14",
+     135.19
+    ],
+    [
+     "2024-11-21",
+     135.5
+    ],
+    [
+     "2024-11-29",
+     133.26
+    ],
+    [
+     "2024-12-06",
+     127.81
+    ],
+    [
+     "2024-12-13",
+     126.77
+    ],
+    [
+     "2024-12-20",
+     119.04
+    ],
+    [
+     "2024-12-30",
+     120.58
+    ],
+    [
+     "2025-01-07",
+     127.56
+    ],
+    [
+     "2025-01-15",
+     137.06
+    ],
+    [
+     "2025-01-23",
+     133.98
+    ],
+    [
+     "2025-01-30",
+     129.78
+    ],
+    [
+     "2025-02-06",
+     126.68
+    ],
+    [
+     "2025-02-13",
+     129.02
+    ],
+    [
+     "2025-02-21",
+     133.08
+    ],
+    [
+     "2025-02-28",
+     126.94
+    ],
+    [
+     "2025-03-07",
+     125.26
+    ],
+    [
+     "2025-03-14",
+     123.92
+    ],
+    [
+     "2025-03-21",
+     125.17
+    ],
+    [
+     "2025-03-28",
+     126.59
+    ],
+    [
+     "2025-04-04",
+     110.55
+    ],
+    [
+     "2025-04-11",
+     108.54
+    ],
+    [
+     "2025-04-21",
+     109.11
+    ],
+    [
+     "2025-04-28",
+     114.14
+    ],
+    [
+     "2025-05-05",
+     108.52
+    ],
+    [
+     "2025-05-12",
+     114.06
+    ],
+    [
+     "2025-05-19",
+     113.95
+    ],
+    [
+     "2025-05-27",
+     111.23
+    ],
+    [
+     "2025-06-03",
+     112.82
+    ],
+    [
+     "2025-06-10",
+     117.88
+    ],
+    [
+     "2025-06-17",
+     124.64
+    ],
+    [
+     "2025-06-25",
+     119.82
+    ],
+    [
+     "2025-07-02",
+     122.88
+    ],
+    [
+     "2025-07-10",
+     121.73
+    ],
+    [
+     "2025-07-17",
+     118.43
+    ],
+    [
+     "2025-07-24",
+     119.05
+    ],
+    [
+     "2025-07-31",
+     120.02
+    ],
+    [
+     "2025-08-07",
+     115.97
+    ],
+    [
+     "2025-08-14",
+     119.79
+    ],
+    [
+     "2025-08-21",
+     118.51
+    ],
+    [
+     "2025-08-28",
+     124.34
+    ],
+    [
+     "2025-09-05",
+     117.93
+    ],
+    [
+     "2025-09-12",
+     118.16
+    ],
+    [
+     "2025-09-19",
+     116.0
+    ],
+    [
+     "2025-09-26",
+     117.31
+    ],
+    [
+     "2025-10-03",
+     110.83
+    ],
+    [
+     "2025-10-10",
+     108.07
+    ],
+    [
+     "2025-10-17",
+     106.22
+    ],
+    [
+     "2025-10-24",
+     106.38
+    ],
+    [
+     "2025-10-31",
+     105.84
+    ],
+    [
+     "2025-11-07",
+     105.41
+    ],
+    [
+     "2025-11-14",
+     110.4
+    ],
+    [
+     "2025-11-21",
+     106.97
+    ],
+    [
+     "2025-12-01",
+     109.71
+    ],
+    [
+     "2025-12-08",
+     110.62
+    ],
+    [
+     "2025-12-15",
+     105.93
+    ],
+    [
+     "2025-12-22",
+     103.42
+    ],
+    [
+     "2025-12-30",
+     105.66
+    ],
+    [
+     "2026-01-07",
+     102.55
+    ],
+    [
+     "2026-01-14",
+     110.74
+    ],
+    [
+     "2026-01-22",
+     106.32
+    ],
+    [
+     "2026-01-29",
+     112.08
+    ],
+    [
+     "2026-02-05",
+     112.49
+    ],
+    [
+     "2026-02-12",
+     117.85
+    ],
+    [
+     "2026-02-20",
+     123.08
+    ],
+    [
+     "2026-02-27",
+     124.08
+    ],
+    [
+     "2026-03-06",
+     131.41
+    ],
+    [
+     "2026-03-13",
+     133.6
+    ],
+    [
+     "2026-03-20",
+     138.73
+    ],
+    [
+     "2026-03-27",
+     149.56
+    ],
+    [
+     "2026-04-06",
+     143.05
+    ],
+    [
+     "2026-04-13",
+     136.96
+    ],
+    [
+     "2026-04-20",
+     129.16
+    ],
+    [
+     "2026-04-27",
+     133.22
+    ],
+    [
+     "2026-05-04",
+     141.61
+    ],
+    [
+     "2026-05-11",
+     133.31
+    ],
+    [
+     "2026-05-18",
+     142.99
+    ],
+    [
+     "2026-05-26",
+     136.2
+    ],
+    [
+     "2026-06-02",
+     138.58
+    ],
+    [
+     "2026-06-09",
+     137.33
+    ],
+    [
+     "2026-06-16",
+     132.05
+    ],
+    [
+     "2026-06-24",
+     134.45
+    ],
+    [
+     "2026-07-01",
+     128.59
+    ],
+    [
+     "2026-07-09",
+     133.54
+    ],
+    [
+     "2026-07-16",
+     138.46
+    ],
+    [
+     "2026-07-23",
+     145.49
+    ],
+    [
+     "2026-07-30",
+     145.51
+    ],
+    [
+     "2026-08-06",
+     136.2
+    ],
+    [
+     "2026-08-13",
+     141.41
+    ],
+    [
+     "2026-08-20",
+     152.19
+    ],
+    [
+     "2026-08-27",
+     144.5
+    ],
+    [
+     "2026-09-03",
+     145.96
+    ],
+    [
+     "2026-09-11",
+     147.36
+    ],
+    [
+     "2026-09-18",
+     144.23
+    ],
+    [
+     "2026-09-25",
+     140.35
+    ],
+    [
+     "2026-10-02",
+     141.38
+    ],
+    [
+     "2026-10-09",
+     148.16
+    ],
+    [
+     "2026-10-16",
+     158.01
+    ],
+    [
+     "2026-10-23",
+     163.03
+    ],
+    [
+     "2026-10-30",
+     165.54
+    ],
+    [
+     "2026-11-06",
+     147.13
+    ],
+    [
+     "2026-11-13",
+     158.32
+    ],
+    [
+     "2026-11-20",
+     148.6
+    ],
+    [
+     "2026-11-30",
+     151.52
+    ]
+   ],
+   "sources": [
+    {
+     "name": "SEC filings",
+     "detail": "Quarter ended 2026-09-30, filed 2026-11-05",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=821189&type=10-&dateb=&owner=include&count=20"
+    },
+    {
+     "name": "Yahoo Finance closing prices",
+     "detail": "Through 2026-11-30",
+     "url": "https://finance.yahoo.com/quote/EOG/history"
+    }
+   ],
+   "stage": "Strong and building"
+  },
+  {
    "symbol": "HPE",
    "name": "Hewlett Packard Enterprise",
    "sector": "Information Technology",
@@ -5929,13 +6468,13 @@
    "month": "2026-12",
    "price": 44.65,
    "price_date": "2026-11-30",
-   "value": 74.79,
-   "value_low": 50.28,
-   "value_high": 106.54,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 73.54,
+   "value_low": 49.44,
+   "value_high": 104.75,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 40% below fair value",
+    "Price is 39% below fair value",
     "Sales up 33.7% on a year ago, against +18.4% two quarters earlier",
     "Keeps 6.7% of sales as profit, against 3.8% a year ago"
    ],
@@ -6468,13 +7007,13 @@
    "month": "2026-12",
    "price": 371.64,
    "price_date": "2026-11-30",
-   "value": 1391.4,
-   "value_low": 855.1,
-   "value_high": 2513.96,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 784.78,
+   "value_low": 570.06,
+   "value_high": 1826.53,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 73% below fair value",
+    "Price is 53% below fair value",
     "Sales up 61.0% on a year ago, against +8.5% two quarters earlier",
     "Keeps 8.4% of sales as profit, against 2.2% a year ago"
    ],
@@ -7007,13 +7546,13 @@
    "month": "2026-12",
    "price": 89.83,
    "price_date": "2026-11-30",
-   "value": 142.01,
-   "value_low": 95.47,
-   "value_high": 202.29,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 139.71,
+   "value_low": 93.93,
+   "value_high": 199.01,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 37% below fair value",
+    "Price is 36% below fair value",
     "Sales up 377.9% on a year ago, against +251.0% two quarters earlier",
     "Keeps 67.0% of sales as profit, against a loss a year ago"
    ],
@@ -7483,545 +8022,6 @@
    "stage": "Strong and building"
   },
   {
-   "symbol": "VLO",
-   "name": "Valero Energy",
-   "sector": "Energy",
-   "side": "long",
-   "month": "2026-12",
-   "price": 339.65,
-   "price_date": "2026-11-30",
-   "value": 1017.14,
-   "value_low": 625.1,
-   "value_high": 1837.75,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
-   "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
-   "points": [
-    "Price is 67% below fair value",
-    "Sales up 43.3% on a year ago, against +7.0% two quarters earlier",
-    "Keeps 8.4% of sales as profit, against 1.2% a year ago"
-   ],
-   "metrics": {
-    "sales_growth": 0.433,
-    "sales_growth_before": 0.0702,
-    "profit_margin": 0.0844,
-    "profit_margin_before": 0.0121,
-    "cash_margin": 0.0947,
-    "cash_margin_before": 0.0224,
-    "pe": 7.3,
-    "cash_yield": 0.1533
-   },
-   "quarter_end": "2026-09-30",
-   "quarters": [
-    [
-     "2023-12-31",
-     35414000000.0,
-     1202000000.0,
-     1021210809.0
-    ],
-    [
-     "2024-03-31",
-     31759000000.0,
-     1245000000.0,
-     1185000000.0
-    ],
-    [
-     "2024-06-30",
-     34490000000.0,
-     880000000.0,
-     2052000000.0
-    ],
-    [
-     "2024-09-30",
-     32876000000.0,
-     364000000.0,
-     866000000.0
-    ],
-    [
-     "2024-12-31",
-     30756000000.0,
-     281000000.0,
-     467000000.0
-    ],
-    [
-     "2025-03-31",
-     30258000000.0,
-     -595000000.0,
-     293000000.0
-    ],
-    [
-     "2025-06-30",
-     29889000000.0,
-     714000000.0,
-     529000000.0
-    ],
-    [
-     "2025-09-30",
-     32168000000.0,
-     1095000000.0,
-     1472000000.0
-    ],
-    [
-     "2025-12-31",
-     30372000000.0,
-     1134000000.0,
-     1378000000.0
-    ],
-    [
-     "2026-03-31",
-     32381000000.0,
-     1263000000.0,
-     1190863167.0
-    ],
-    [
-     "2026-06-30",
-     44476000000.0,
-     3720000000.0,
-     5306481276.0
-    ],
-    [
-     "2026-09-30",
-     46098000000.0,
-     6828000000.0,
-     6648506293.0
-    ]
-   ],
-   "prices": [
-    [
-     "2024-10-31",
-     129.76
-    ],
-    [
-     "2024-11-07",
-     136.11
-    ],
-    [
-     "2024-11-14",
-     140.02
-    ],
-    [
-     "2024-11-21",
-     141.11
-    ],
-    [
-     "2024-11-29",
-     139.08
-    ],
-    [
-     "2024-12-06",
-     131.52
-    ],
-    [
-     "2024-12-13",
-     129.14
-    ],
-    [
-     "2024-12-20",
-     118.59
-    ],
-    [
-     "2024-12-30",
-     119.59
-    ],
-    [
-     "2025-01-07",
-     123.99
-    ],
-    [
-     "2025-01-15",
-     137.91
-    ],
-    [
-     "2025-01-23",
-     140.71
-    ],
-    [
-     "2025-01-30",
-     135.42
-    ],
-    [
-     "2025-02-06",
-     134.29
-    ],
-    [
-     "2025-02-13",
-     130.99
-    ],
-    [
-     "2025-02-21",
-     134.74
-    ],
-    [
-     "2025-02-28",
-     130.73
-    ],
-    [
-     "2025-03-07",
-     126.85
-    ],
-    [
-     "2025-03-14",
-     129.14
-    ],
-    [
-     "2025-03-21",
-     131.51
-    ],
-    [
-     "2025-03-28",
-     131.48
-    ],
-    [
-     "2025-04-04",
-     104.69
-    ],
-    [
-     "2025-04-11",
-     110.7
-    ],
-    [
-     "2025-04-21",
-     108.84
-    ],
-    [
-     "2025-04-28",
-     114.75
-    ],
-    [
-     "2025-05-05",
-     119.34
-    ],
-    [
-     "2025-05-12",
-     130.49
-    ],
-    [
-     "2025-05-19",
-     134.33
-    ],
-    [
-     "2025-05-27",
-     130.71
-    ],
-    [
-     "2025-06-03",
-     130.95
-    ],
-    [
-     "2025-06-10",
-     131.93
-    ],
-    [
-     "2025-06-17",
-     141.77
-    ],
-    [
-     "2025-06-25",
-     135.72
-    ],
-    [
-     "2025-07-02",
-     142.06
-    ],
-    [
-     "2025-07-10",
-     154.81
-    ],
-    [
-     "2025-07-17",
-     144.67
-    ],
-    [
-     "2025-07-24",
-     140.34
-    ],
-    [
-     "2025-07-31",
-     137.31
-    ],
-    [
-     "2025-08-07",
-     132.59
-    ],
-    [
-     "2025-08-14",
-     135.82
-    ],
-    [
-     "2025-08-21",
-     140.29
-    ],
-    [
-     "2025-08-28",
-     151.16
-    ],
-    [
-     "2025-09-05",
-     156.77
-    ],
-    [
-     "2025-09-12",
-     156.72
-    ],
-    [
-     "2025-09-19",
-     162.62
-    ],
-    [
-     "2025-09-26",
-     175.63
-    ],
-    [
-     "2025-10-03",
-     160.4
-    ],
-    [
-     "2025-10-10",
-     158.02
-    ],
-    [
-     "2025-10-17",
-     157.77
-    ],
-    [
-     "2025-10-24",
-     171.05
-    ],
-    [
-     "2025-10-31",
-     169.56
-    ],
-    [
-     "2025-11-07",
-     175.62
-    ],
-    [
-     "2025-11-14",
-     181.76
-    ],
-    [
-     "2025-11-21",
-     173.45
-    ],
-    [
-     "2025-12-01",
-     180.54
-    ],
-    [
-     "2025-12-08",
-     173.56
-    ],
-    [
-     "2025-12-15",
-     167.9
-    ],
-    [
-     "2025-12-22",
-     163.55
-    ],
-    [
-     "2025-12-30",
-     164.86
-    ],
-    [
-     "2026-01-07",
-     183.86
-    ],
-    [
-     "2026-01-14",
-     186.51
-    ],
-    [
-     "2026-01-22",
-     186.89
-    ],
-    [
-     "2026-01-29",
-     182.49
-    ],
-    [
-     "2026-02-05",
-     194.14
-    ],
-    [
-     "2026-02-12",
-     196.91
-    ],
-    [
-     "2026-02-20",
-     200.76
-    ],
-    [
-     "2026-02-27",
-     204.64
-    ],
-    [
-     "2026-03-06",
-     224.63
-    ],
-    [
-     "2026-03-13",
-     230.59
-    ],
-    [
-     "2026-03-20",
-     239.86
-    ],
-    [
-     "2026-03-27",
-     254.32
-    ],
-    [
-     "2026-04-06",
-     245.58
-    ],
-    [
-     "2026-04-13",
-     242.08
-    ],
-    [
-     "2026-04-20",
-     226.28
-    ],
-    [
-     "2026-04-27",
-     238.25
-    ],
-    [
-     "2026-05-04",
-     251.63
-    ],
-    [
-     "2026-05-11",
-     248.13
-    ],
-    [
-     "2026-05-18",
-     258.52
-    ],
-    [
-     "2026-05-26",
-     241.45
-    ],
-    [
-     "2026-06-02",
-     258.26
-    ],
-    [
-     "2026-06-09",
-     253.78
-    ],
-    [
-     "2026-06-16",
-     244.13
-    ],
-    [
-     "2026-06-24",
-     242.43
-    ],
-    [
-     "2026-07-01",
-     269.44
-    ],
-    [
-     "2026-07-09",
-     281.25
-    ],
-    [
-     "2026-07-16",
-     300.26
-    ],
-    [
-     "2026-07-23",
-     305.26
-    ],
-    [
-     "2026-07-30",
-     311.71
-    ],
-    [
-     "2026-08-06",
-     302.99
-    ],
-    [
-     "2026-08-13",
-     342.92
-    ],
-    [
-     "2026-08-20",
-     341.51
-    ],
-    [
-     "2026-08-27",
-     346.59
-    ],
-    [
-     "2026-09-03",
-     370.69
-    ],
-    [
-     "2026-09-11",
-     390.42
-    ],
-    [
-     "2026-09-18",
-     413.28
-    ],
-    [
-     "2026-09-25",
-     387.18
-    ],
-    [
-     "2026-10-02",
-     406.3
-    ],
-    [
-     "2026-10-09",
-     433.75
-    ],
-    [
-     "2026-10-16",
-     444.71
-    ],
-    [
-     "2026-10-23",
-     419.28
-    ],
-    [
-     "2026-10-30",
-     399.66
-    ],
-    [
-     "2026-11-06",
-     346.45
-    ],
-    [
-     "2026-11-13",
-     379.83
-    ],
-    [
-     "2026-11-20",
-     334.18
-    ],
-    [
-     "2026-11-30",
-     339.65
-    ]
-   ],
-   "sources": [
-    {
-     "name": "SEC filings",
-     "detail": "Quarter ended 2026-09-30, filed 2026-10-28",
-     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1035002&type=10-&dateb=&owner=include&count=20"
-    },
-    {
-     "name": "Yahoo Finance closing prices",
-     "detail": "Through 2026-11-30",
-     "url": "https://finance.yahoo.com/quote/VLO/history"
-    }
-   ],
-   "stage": "Getting stronger"
-  },
-  {
    "symbol": "ARES",
    "name": "Ares Management",
    "sector": "Financials",
@@ -8029,13 +8029,13 @@
    "month": "2026-12",
    "price": 137.88,
    "price_date": "2026-11-30",
-   "value": 65.64,
-   "value_low": 51.34,
-   "value_high": 89.87,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 69.76,
+   "value_low": 54.56,
+   "value_high": 95.51,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 110% above fair value",
+    "Price is 98% above fair value",
     "Sales down 13.5% on a year ago, against +28.2% two quarters earlier",
     "Keeps 11.4% of sales as profit, against 19.7% a year ago"
    ],
@@ -8568,13 +8568,13 @@
    "month": "2026-12",
    "price": 152.53,
    "price_date": "2026-11-30",
-   "value": 73.16,
-   "value_low": 58.04,
-   "value_high": 88.24,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 105.84,
+   "value_low": 83.97,
+   "value_high": 127.66,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 108% above fair value",
+    "Price is 44% above fair value",
     "Sales up 3.9% on a year ago, against +5.7% two quarters earlier",
     "Keeps 21.3% of sales as profit, against 21.9% a year ago"
    ],
@@ -9107,13 +9107,13 @@
    "month": "2026-12",
    "price": 96.43,
    "price_date": "2026-11-30",
-   "value": 41.47,
-   "value_low": 32.43,
-   "value_high": 56.78,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 43.72,
+   "value_low": 34.19,
+   "value_high": 59.86,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 133% above fair value",
+    "Price is 121% above fair value",
     "Sales down 17.4% on a year ago, against +38.8% two quarters earlier",
     "Keeps 16.8% of sales as profit, against 13.8% a year ago"
    ],
@@ -9646,13 +9646,13 @@
    "month": "2026-12",
    "price": 278.42,
    "price_date": "2026-11-30",
-   "value": 201.57,
-   "value_low": 145.53,
-   "value_high": 293.26,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 166.84,
+   "value_low": 120.46,
+   "value_high": 242.74,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 38% above fair value",
+    "Price is 67% above fair value",
     "Sales up 1.1% on a year ago, against +9.4% two quarters earlier",
     "Keeps 32.4% of sales as profit, against 32.0% a year ago"
    ],
@@ -10185,13 +10185,13 @@
    "month": "2026-12",
    "price": 109.26,
    "price_date": "2026-11-30",
-   "value": 59.73,
-   "value_low": 43.12,
-   "value_high": 86.9,
-   "value_basis": "Atlas model v4 on November 30, 2026 data",
+   "value": 49.18,
+   "value_low": 35.51,
+   "value_high": 71.55,
+   "value_basis": "Atlas model v5 on November 30, 2026 data",
    "label": "Rebuilt December 23, 2026 with a new method, from filings and prices public on November 30. Not published at the time.",
    "points": [
-    "Price is 83% above fair value",
+    "Price is 122% above fair value",
     "Sales down 4.5% on a year ago, against +8.8% two quarters earlier",
     "Keeps 6.7% of sales as profit, against 5.0% a year ago"
    ],

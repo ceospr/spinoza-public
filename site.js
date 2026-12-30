@@ -22,8 +22,8 @@
     } catch (_) { text('since', 'Unavailable'); text('asof', 'Results could not be loaded. Refresh the page to try again.'); }
   }
   let lists = [];
-  const late = r => /^(Rebuilt|Reconstructed)/.test(r.methodology || '');
-  function drawLists() { columns($('list-months'), lists.map(r => [day(r.month + '-15', {month: 'short'}) + (late(r) ? '*' : ''), r.return_pct, `${day(r.start_date)} to ${day(r.end_date)}${r.status === 'final' ? '' : ' so far'}`]), {label: 'Research list return by month', direct: true, left: 6, height: 220, wide: 44, fmt: points}); }
+  const came = m => { const t = theses.find(t => t.month === m), p = t && /^Published (.+)\.$/.exec(t.label || ''); return p ? `, list published ${p[1]}` : ''; };
+  function drawLists() { columns($('list-months'), lists.map(r => [day(r.month + '-15', {month: 'short'}) , r.return_pct, `${day(r.start_date)} to ${day(r.end_date)}${r.status === 'final' ? '' : ' so far'}${came(r.month)}`]), {label: 'Research list return by month', direct: true, left: 6, height: 220, wide: 44, fmt: points}); }
 
   const away = t => ok(t.value) ? Math.abs(t.value / t.price - 1) : -1;
   function row(t) {
@@ -68,10 +68,10 @@
   function fromHash() { const m = /^#(\d{4}-\d{2})\/([A-Z0-9.-]+)$/.exec(location.hash); if (!m) return; const t = theses.find(t => t.month === m[1] && t.symbol === m[2]); if (t) { list(t.month); show(t, false); } }
   async function research() {
     try { const d = await get('data/research-theses.json'); if (d.schema_version !== 'spinoza.public-theses.v1') throw Error(); theses = d.theses.filter(valid); if (!theses.length) { text('ideas-note', 'The next research list will appear here.'); return; }
-      const ms = [...new Set(theses.map(t => t.month))].sort().reverse(); if (ms.length > 1) $('months').replaceChildren(...ms.slice(0, 6).map(m => { const b = el('button', '', day(m + '-15', {month: 'short', year: 'numeric'})); b.type = 'button'; b.dataset.m = m; b.addEventListener('click', () => list(m)); return b; })); list(ms[0]); fromHash();
+      const ms = [...new Set(theses.map(t => t.month))].sort().reverse(); if (ms.length > 1) $('months').replaceChildren(...ms.slice(0, 6).map(m => { const b = el('button', '', day(m + '-15', {month: 'short', year: 'numeric'})); b.type = 'button'; b.dataset.m = m; b.addEventListener('click', () => list(m)); return b; })); list(ms[0]); if (lists.length) drawLists(); fromHash();
     } catch (_) { text('ideas-note', 'The research could not be loaded. Refresh the page to try again.'); }
   }
-  async function tracker() { try { const d = await get('data/atlas_pulse_tracker.json'); lists = (d.months || []).filter(r => ok(r.return_pct)); if (lists.some(late)) text('lists-note', 'Equal weight across the names, before costs. * Worked out afterwards, not published at the time.'); drawLists(); } catch (_) { text('lists-note', 'These results could not be loaded.'); } }
+  async function tracker() { try { const d = await get('data/atlas_pulse_tracker.json'); lists = (d.months || []).filter(r => ok(r.return_pct)); drawLists(); } catch (_) { text('lists-note', 'These results could not be loaded.'); } }
   document.addEventListener('DOMContentLoaded', () => {
     const dlg = $('thesis'); dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); }); dlg.addEventListener('close', () => { open = null; history.replaceState(null, '', location.pathname + '#ideas'); });
     dashboard(); research(); tracker(); text('year', new Date().getFullYear()); if (window.renderResearchPreview) renderResearchPreview('#research-preview', {limit: 3});
